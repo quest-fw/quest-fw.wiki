@@ -1,3 +1,3 @@
 # Targets
 
-* Beaglebone Black PRU
+* [Beaglebone Black PRU](https://github.com/genemerewether/fprime/wiki/BBB_PRU)
